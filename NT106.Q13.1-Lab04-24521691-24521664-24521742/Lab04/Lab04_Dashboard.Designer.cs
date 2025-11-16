@@ -86,6 +86,7 @@
             Btn_Bai03.TabIndex = 4;
             Btn_Bai03.Text = "Bài 3";
             Btn_Bai03.UseVisualStyleBackColor = true;
+            Btn_Bai03.Click += Btn_Bai03_Click;
             // 
             // Btn_Bai06
             // 
